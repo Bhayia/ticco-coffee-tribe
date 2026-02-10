@@ -35,6 +35,10 @@
         color: var(--coffee);
       }
 
+      .text-cream {
+        color: var(--cream);
+      }
+
       .bg-coffee {
         background-color: var(--coffee);
       }
@@ -47,6 +51,26 @@
         border-color: var(--coffee);
       }
 
+      .border-cream {
+        border-color: var(--cream);
+      }
+    </style>
+
+    <!-- Tailwind Configuration for custom colors -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              coffee: '#4B3621',
+              cream: '#FAF9F6',
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
       /* Antigravity Theme Utilities */
       @keyframes float {
         0%, 100% { transform: translateY(0); }

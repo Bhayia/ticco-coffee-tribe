@@ -24,7 +24,9 @@ import {
   Tent,
   Pin,
   Menu,
-  X
+  X,
+  Facebook,
+  Linkedin
 } from 'lucide-react';
 
 // --- Types ---
@@ -60,9 +62,9 @@ const Navbar = () => {
           
           {/* Desktop Menu */}
           <div className="hidden lg:flex items-center gap-10 text-sm font-medium text-coffee">
-            <a href="#features" className="hover:text-coffee/70 transition-colors uppercase tracking-widest">Features</a>
-            <a href="#community" className="hover:text-coffee/70 transition-colors uppercase tracking-widest">Community</a>
-            <a href="#roasters" className="hover:text-coffee/70 transition-colors uppercase tracking-widest">Roasters</a>
+            <a href="#features" className="hover:text-coffee/70 transition-colors uppercase tracking-widest">Expeditions</a>
+            <a href="#community" className="hover:text-coffee/70 transition-colors uppercase tracking-widest">Marketplace</a>
+            <a href="#roasters" className="hover:text-coffee/70 transition-colors uppercase tracking-widest">The Tribe</a>
             <button className="bg-coffee text-cream px-8 py-3 rounded-full font-bold uppercase tracking-wider hover:scale-105 transition-all shadow-xl active:scale-95 anti-gravity">
               Join Now
             </button>
@@ -80,9 +82,9 @@ const Navbar = () => {
         {/* Mobile Menu Overlay */}
         <div className={`lg:hidden fixed inset-0 z-40 bg-cream/95 backdrop-blur-xl transition-all duration-500 ${isMobileMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible pointer-events-none'}`}>
           <div className="flex flex-col items-center justify-center h-full gap-8 text-2xl font-serif text-coffee">
-            <a href="#features" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-coffee/70 transition-colors uppercase tracking-widest">Features</a>
-            <a href="#community" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-coffee/70 transition-colors uppercase tracking-widest">Community</a>
-            <a href="#roasters" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-coffee/70 transition-colors uppercase tracking-widest">Roasters</a>
+            <a href="#features" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-coffee/70 transition-colors uppercase tracking-widest">Expeditions</a>
+            <a href="#community" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-coffee/70 transition-colors uppercase tracking-widest">Marketplace</a>
+            <a href="#roasters" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-coffee/70 transition-colors uppercase tracking-widest">The Tribe</a>
             <button className="bg-coffee text-cream px-10 py-4 rounded-full font-bold uppercase tracking-wider shadow-xl active:scale-95 mt-4">
               Join Now
             </button>
@@ -97,7 +99,7 @@ const Hero = () => (
   <section className="relative min-h-[85vh] md:min-h-[90vh] flex items-center pt-24 pb-12 md:pt-32 md:pb-20 px-6 overflow-hidden">
     <div className="container mx-auto text-center relative z-10">
       <h1 className="text-4xl sm:text-5xl md:text-8xl font-serif font-bold text-coffee mb-6 md:mb-8 leading-tight md:leading-[1.1] tracking-tight animate-fadeIn">
-        Ready to Escape
+        Ready to <br /><span className="text-coffee/40 italic">Escape</span>?
       </h1>
       
       <p className="text-lg md:text-2xl text-coffee mb-10 md:mb-12 max-w-3xl mx-auto leading-relaxed font-light opacity-90">
@@ -114,11 +116,11 @@ const Hero = () => (
 );
 
 const TextureDivider = () => (
-  <section className="full-bleed h-[200px] md:h-[400px] overflow-hidden my-0 p-0">
+  <section className="relative w-full h-[200px] md:h-[400px] overflow-hidden my-0 p-0">
     <img 
       src="/ticoo_wbsuite_image.webp" 
       alt="Official Ticoo Coffee Tribe texture" 
-      className="w-full h-full object-cover filter brightness-95"
+      className="absolute inset-0 w-full h-full object-cover filter brightness-95"
     />
   </section>
 );
@@ -175,16 +177,16 @@ const Footer = () => (
             <span className="text-3xl font-bold tracking-tighter">Ticoo<span className="font-light opacity-50">Tribe</span></span>
           </div>
           <p className="text-xl text-coffee/60 font-light max-w-sm">
-            Elevating the home barista experience to new heights and zero gravity.
+            Go beyond your morning cup and see the beautiful places your coffee comes from.
           </p>
         </div>
         
         <div>
           <h4 className="text-sm font-bold uppercase tracking-widest mb-8">Social Orbit</h4>
           <div className="flex flex-col gap-4 font-light text-coffee/60">
-            <a href="#" className="hover:text-coffee transition-colors flex items-center gap-2"><Twitter className="w-4 h-4" /> Twitter / X</a>
+            <a href="#" className="hover:text-coffee transition-colors flex items-center gap-2"><Linkedin className="w-4 h-4" /> LinkedIn</a>
             <a href="#" className="hover:text-coffee transition-colors flex items-center gap-2"><Instagram className="w-4 h-4" /> Instagram</a>
-            <a href="#" className="hover:text-coffee transition-colors flex items-center gap-2"><Github className="w-4 h-4" /> GitHub</a>
+            <a href="#" className="hover:text-coffee transition-colors flex items-center gap-2"><Facebook className="w-4 h-4" /> Facebook</a>
           </div>
         </div>
         
@@ -222,7 +224,7 @@ export default function App() {
         <section className="py-24 md:py-40 px-6 text-center relative overflow-hidden">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[150%] h-[150%] bg-[radial-gradient(circle,rgba(75,54,33,0.03)_0%,transparent_70%)]" />
           <div className="container mx-auto relative z-10">
-            <h2 className="text-4xl md:text-8xl font-serif text-coffee mb-8 md:mb-10 leading-tight">Ready to <br /><span className="text-coffee/40 italic">Escape</span> Earth?</h2>
+            <h2 className="text-4xl md:text-8xl font-serif text-coffee mb-8 md:mb-10 leading-tight">Ready to <br /><span className="text-coffee/40 italic">Escape</span>?</h2>
             <p className="text-lg md:text-xl text-coffee/60 mb-10 md:mb-12 max-w-xl mx-auto font-light leading-relaxed">
               The waitlist is filling fast. Secure your spot in the first wave of the Ticoo Coffee Tribe today.
             </p>
