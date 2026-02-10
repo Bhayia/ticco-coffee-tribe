@@ -11,52 +11,73 @@
     />
     <style>
       :root {
-        --coffee: #4b3621;
-        --cream: #faf9f6;
+        --coffee: #4B3621;
+        --cream: #FAF9F6;
+        --text-primary: #4B3621;
+        --bg-primary: #FAF9F6;
       }
+      
       body {
-        font-family: "Outfit", "Inter", sans-serif;
-        background-color: var(--cream);
+        font-family: "Inter", sans-serif;
+        background-color: var(--bg-primary);
+        color: var(--text-primary);
+        margin: 0;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
       }
+
       .font-serif {
         font-family: "Playfair Display", serif;
       }
-      .bg-cream {
-        background-color: var(--cream);
-      }
+
       .text-coffee {
         color: var(--coffee);
       }
+
       .bg-coffee {
         background-color: var(--coffee);
       }
+
+      .bg-cream {
+        background-color: var(--cream);
+      }
+
       .border-coffee {
         border-color: var(--coffee);
       }
 
+      /* Antigravity Theme Utilities */
       @keyframes float {
-        0% {
-          transform: translateY(0px) rotate(0deg);
-        }
-        50% {
-          transform: translateY(-20px) rotate(1deg);
-        }
-        100% {
-          transform: translateY(0px) rotate(0deg);
-        }
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-15px); }
       }
+
       .anti-gravity {
         animation: float 6s ease-in-out infinite;
       }
-      .glass-card {
-        background: rgba(255, 255, 255, 0.4);
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-        border: 1px solid rgba(255, 255, 255, 0.3);
-        box-shadow: 0 8px 32px 0 rgba(75, 54, 33, 0.05);
+
+      .weightless-grid {
+        display: grid;
+        gap: 2rem;
       }
-      .scroll-reveal {
-        transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+
+      .minimal-border {
+        border: 1px solid rgba(75, 54, 33, 0.1);
+      }
+
+      .full-bleed {
+        width: 100vw;
+        position: relative;
+        left: 50%;
+        right: 50%;
+        margin-left: -50vw;
+        margin-right: -50vw;
+      }
+
+      ::selection {
+        background-color: var(--coffee);
+        color: var(--cream);
       }
     </style>
     <script type="importmap">
